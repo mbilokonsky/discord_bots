@@ -1,0 +1,39 @@
+{
+  "name": "gemini-discord-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot powered by Google's Gemini AI that acts as an ambient presence in your Discord channels, deciding when to participate in conversations.",
+  "homepage": "https://github.com/mbilokonsky/gemini-discord-bot#readme",
+  "bugs": {
+    "url": "https://github.com/mbilokonsky/gemini-discord-bot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mbilokonsky/gemini-discord-bot.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "nodemon --watch src --exec ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@bots/common": "file:../common",
+    "@google/generative-ai": "^0.24.1",
+    "chalk": "^4.1.2",
+    "cheerio": "^1.1.2",
+    "discord.js": "^14.25.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [],
+  "types": "./dist/index.d.ts"
+}

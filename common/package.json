@@ -1,0 +1,28 @@
+{
+  "name": "@bots/common",
+  "version": "1.0.0",
+  "description": "Shared utilities for Discord bots",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "utilities"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/spinnies": "^0.5.3",
+    "discord.js": "^14.25.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "spinnies": "^0.5.1"
+  }
+}
